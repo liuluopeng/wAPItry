@@ -18,6 +18,7 @@ windows = { version = "0.62.2", features = [
     "Win32_UI_Input",
     "Win32_UI_Input_KeyboardAndMouse",
     "Win32_UI_Input_Pointer",
+    "Win32_UI_Controls",
     "Win32_UI_WindowsAndMessaging",
 ] }
 
@@ -28,3 +29,11 @@ path = "src/bin/wm_pointer_test.rs"
 [[bin]]
 name = "raw_hid_test"
 path = "src/bin/raw_hid_test.rs"
+
+[[bin]]
+name = "raw_hid_debug"
+path = "src/bin/raw_hid_debug.rs"
+
+[[bin]]
+name = "raw_input_trans_draw_dbg"
+path = "src/bin/raw_input_trans_draw_dbg.rs"
